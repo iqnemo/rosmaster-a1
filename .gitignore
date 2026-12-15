@@ -1,0 +1,23 @@
+# Public portfolio. Opt in reviewed files and source directories explicitly.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/docs/
+/docs/*
+!/docs/bring-up.md
+!/docs/roadmap.md
+
+# Never include local environment files, robotics recordings or build output.
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+**/*.bag
+**/*.db3
+**/*.mcap
+**/build/
+**/install/
+**/log/
+**/__pycache__/
+**/.venv/
